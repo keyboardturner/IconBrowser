@@ -1,5 +1,11 @@
 [Full Changelog & Previous Releases](https://github.com/keyboardturner/IconBrowser/releases)
 
+# 0.1.2
+
+12.1.7 toc update
+
+rebuild icon data
+
 # 0.1.1
 
 Fixed issue with atlas entries showing up in iconbrowser (these are incompatible with most icon selections) and fixed a potential error
